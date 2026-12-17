@@ -41,9 +41,6 @@ qu'attend la tâche :
   des lignes, lancer un recalcul, enregistrer.
 - **Remplir des formulaires et saisir des données** — frappe répétitive dans
   des applis web ou bureau dépourvues d'API.
-- **Piloter des applis qui bloquent les bots et les macros** — l'entrée étant
-  du vrai USB-HID, les logiciels qui refusent les scripts l'acceptent quand
-  même.
 - **Lancer des lots la nuit, sans surveillance** — mettez une liste en file ;
   il vérifie chaque écran avant d'agir, donc rien ne se déclenche dans la
   mauvaise fenêtre.

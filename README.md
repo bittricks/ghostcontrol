@@ -47,8 +47,6 @@ when the screen is the one the task expects:
   recalculation, save.
 - **Fill forms and do data entry** — repetitive typing into web or desktop
   apps that have no API.
-- **Drive apps that reject bots and macros** — because the input is real
-  USB-HID, software that blocks scripts still accepts it.
 - **Run unattended batches overnight** — queue a list of tasks; it verifies
   every screen first, so nothing fires in the wrong window.
 - **Operate a second or headless PC remotely** — no agent, driver or

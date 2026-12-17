@@ -38,8 +38,6 @@ automatizam — sempre agindo só quando a tela é a que a tarefa espera:
   dispara um recálculo e salva.
 - **Preencher formulários e fazer entrada de dados** — digitação repetitiva
   em apps web ou desktop que não têm API.
-- **Operar apps que barram bots e macros** — como a entrada é USB-HID real,
-  softwares que bloqueiam scripts mesmo assim aceitam.
 - **Rodar lotes sem supervisão de madrugada** — enfileira uma lista; ele
   confere cada tela antes, então nada dispara na janela errada.
 - **Controlar um segundo PC (ou sem monitor) remotamente** — sem agente,

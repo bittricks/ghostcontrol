@@ -39,8 +39,6 @@ actuando únicamente cuando la pantalla es la que la tarea espera:
   fuerza un recálculo y guarda.
 - **Rellenar formularios y cargar datos** — escritura repetitiva en
   aplicaciones web o de escritorio que no tienen API.
-- **Manejar apps que bloquean bots y macros** — como la entrada es USB-HID
-  real, el software que rechaza los scripts aun así la acepta.
 - **Ejecutar lotes de madrugada, sin supervisión** — pon una lista en cola; él
   comprueba cada pantalla antes de actuar, así nada se dispara en la ventana
   equivocada.
