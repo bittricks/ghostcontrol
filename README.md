@@ -23,6 +23,11 @@ the lock screen or the wrong app.
 
 MIT · built on a CH9329 USB-HID bridge + an HDMI capture card
 
+<p align="center">
+  <img src="docs/brand/demo.gif" alt="GhostControl demo: unlocks Windows and builds a DCF in Excel, typed by the device (3x speed)" width="270"><br>
+  <sub><i><a href="https://youtube.com/shorts/GbreYu3WqBw">Full 90s uncut demo on YouTube</a></i></sub>
+</p>
+
 ---
 
 ## What you can automate
