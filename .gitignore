@@ -13,6 +13,7 @@ captures/
 
 # --- target-screen frames hold private data ---
 *.png
+!docs/brand/*.png
 !templates/*.png
 
 # --- python ---

@@ -1,0 +1,13 @@
+/* GhostControl: official colors (v5 artwork palette) */
+:root{
+  --gc-bg-top:#1b0036; --gc-bg:#05000d;      /* background: radial gradient, purple -> near black */
+  --gc-cyan:#00f0ff;                          /* primary neon: robot, links, URLs */
+  --gc-magenta:#ff2e88;                       /* secondary neon: grid, glitch, eyes */
+  --gc-yellow:#ffe600;                        /* highlight: text bands, sparks */
+  --gc-ink:#07000f;                           /* thick outline, text on yellow */
+  --gc-robot-body:#140028; --gc-robot-screen:#001a22;
+  --gc-steel-dark:#2b2b36; --gc-steel:#8a8aa3; --gc-metal:#c9c9d8;  /* chain, spikes, boot */
+  --gc-skin:#f0a882; --gc-skin-shade:#e89a72; --gc-punk-purple:#3a1d5c;
+  --gc-white:#ffffff;
+  --gc-font:"JetBrains Mono",ui-monospace,monospace; /* headings: 800 italic + cyan/magenta glitch */
+}

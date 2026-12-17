@@ -32,9 +32,9 @@ qu'attend la tâche :
 
 - **Répondre aux chats et aux messages** — WhatsApp Web, Telegram, Slack,
   Teams : repérer un nouveau message, taper la réponse, l'envoyer.
-- **Garder une machine active, sans extinction** — l'empêcher de se mettre en
-  veille, de se verrouiller ou de rester inactive pendant les tâches longues,
-  sans toucher aux options d'alimentation.
+- **Surveiller les longues tâches sans surveillance** — suivre une longue
+  installation, un rendu ou un traitement par lots et cliquer sur les invites
+  quand elles apparaissent.
 - **Répondre et trier les e-mails** — ouvrir le client, lire ce qui est à
   l'écran, taper la réponse, classer.
 - **Modifier des feuilles de calcul** — ouvrir Excel ou Google Sheets, saisir
