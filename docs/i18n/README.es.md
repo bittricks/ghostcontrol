@@ -31,9 +31,8 @@ actuando únicamente cuando la pantalla es la que la tarea espera:
 
 - **Responder chats y mensajes** — WhatsApp Web, Telegram, Slack, Teams:
   detecta un mensaje nuevo, escribe la respuesta y la envía.
-- **Mantener una máquina activa, sin que se apague** — evita que se suspenda,
-  se bloquee o quede inactiva durante tareas largas, sin tocar las opciones de
-  energía.
+- **Vigilar tareas largas y desatendidas** — sigue una instalación, un render
+  o un lote largo y hace clic en los avisos cuando aparecen.
 - **Responder y ordenar el correo** — abre el cliente, lee lo que hay en
   pantalla, escribe la respuesta y archiva.
 - **Editar hojas de cálculo** — abre Excel o Google Sheets, introduce filas,

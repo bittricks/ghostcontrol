@@ -1,8 +1,11 @@
 <!-- Public-repo README. PT version: README.pt-BR.md -->
 
+<p align="center"><img src="docs/brand/banner.png" alt="GhostControl: the machine works, the human decides" width="100%"></p>
+
 # GhostControl
 
 **An agentless software KVM that operates your own machine like a human.**
+*The machine works. The human decides.*
 
 It performs real tasks on your second machine: it **reads the screen,
 understands what state it's in, then types and clicks** — on hardware the
@@ -31,8 +34,8 @@ when the screen is the one the task expects:
 
 - **Reply to chats and messages** — WhatsApp Web, Telegram, Slack, Teams:
   spot a new message, type the answer, hit send.
-- **Keep a machine awake and active** — stop it sleeping, locking or going
-  idle during long jobs, without changing power settings.
+- **Babysit long, unattended jobs** — watch a long install, render or batch
+  run and click through the prompts when they appear.
 - **Answer and triage email** — open the client, read what's on screen, type
   the reply, file the message.
 - **Edit spreadsheets** — open Excel or Google Sheets, enter rows, trigger a

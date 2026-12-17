@@ -30,8 +30,8 @@ automatizam — sempre agindo só quando a tela é a que a tarefa espera:
 
 - **Responder chats e mensagens** — WhatsApp Web, Telegram, Slack, Teams:
   detecta a mensagem nova, digita a resposta e envia.
-- **Manter a máquina ativa, sem desligar** — impede dormir, bloquear ou ficar
-  ociosa durante tarefas longas, sem mexer nas opções de energia.
+- **Vigiar tarefas longas sem ninguém por perto** — acompanha uma instalação,
+  renderização ou lote demorado e clica nos avisos quando aparecem.
 - **Responder e triar e-mails** — abre o cliente, lê o que está na tela,
   digita a resposta e arquiva.
 - **Editar planilhas** — abre o Excel ou o Google Sheets, insere linhas,
